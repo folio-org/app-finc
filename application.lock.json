@@ -1,7 +1,7 @@
 {
-  "id" : "app-finc-1.1.0-SNAPSHOT.100200000011743",
+  "id" : "app-finc-1.1.0-SNAPSHOT.100200000011765",
   "name" : "app-finc",
-  "version" : "1.1.0-SNAPSHOT.100200000011743",
+  "version" : "1.1.0-SNAPSHOT.100200000011765",
   "description" : "Application descriptor for the FOLIO finc application",
   "modules" : [ {
     "id" : "mod-finc-config-7.1.0-SNAPSHOT.2023",
@@ -9,13 +9,13 @@
     "version" : "7.1.0-SNAPSHOT.2023"
   } ],
   "uiModules" : [ {
+    "id" : "folio_finc-select-8.2.1099000000000519",
+    "name" : "folio_finc-select",
+    "version" : "8.2.1099000000000519"
+  }, {
     "id" : "folio_finc-config-8.1.1099000000000627",
     "name" : "folio_finc-config",
     "version" : "8.1.1099000000000627"
-  }, {
-    "id" : "folio_finc-select-8.2.1099000000000516",
-    "name" : "folio_finc-select",
-    "version" : "8.2.1099000000000516"
   }, {
     "id" : "folio_plugin-find-finc-metadata-collection-8.1.1099000000000237",
     "name" : "folio_plugin-find-finc-metadata-collection",
@@ -672,7 +672,7 @@
       }
     }
   }, {
-    "id" : "folio_finc-select-8.2.1099000000000516",
+    "id" : "folio_finc-select-8.2.1099000000000519",
     "name" : "description for finc-select-app",
     "requires" : [ {
       "id" : "finc-select-metadata-sources",
@@ -748,17 +748,17 @@
     } ],
     "metadata" : {
       "stripes" : {
-        "home" : "/finc-select/metadata-sources?filters=status.active,status.implementation",
-        "icons" : [ {
-          "alt" : "FINC select",
-          "name" : "app",
-          "title" : "fincSelect"
-        } ],
-        "route" : "/finc-select",
         "actsAs" : [ "app", "settings" ],
         "displayName" : "ui-finc-select.meta.title",
+        "route" : "/finc-select",
+        "home" : "/finc-select/metadata-sources?filters=status.active,status.implementation",
+        "queryResource" : "query",
         "stripesDeps" : [ "@folio/stripes-leipzig-components" ],
-        "queryResource" : "query"
+        "icons" : [ {
+          "name" : "app",
+          "alt" : "FINC select",
+          "title" : "fincSelect"
+        } ]
       }
     }
   }, {
